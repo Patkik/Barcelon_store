@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.barcelonastore.ui.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_loginFragment_to_dashboardFragment"
+            app:destination="@id/dashboardFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_loginFragment_to_supplierDashboardFragment"
+            app:destination="@id/supplierDashboardFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_loginFragment_to_signupFragment"
+            app:destination="@id/signupFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/signupFragment"
+        android:name="com.example.barcelonastore.ui.SignupFragment"
+        android:label="Sign Up"
+        tools:layout="@layout/fragment_signup" />
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.example.barcelonastore.ui.DashboardFragment"
+        android:label="@string/dashboard"
+        tools:layout="@layout/fragment_dashboard" />
+
+    <fragment
+        android:id="@+id/supplierDashboardFragment"
+        android:name="com.example.barcelonastore.ui.SupplierDashboardFragment"
+        android:label="Supplier Dashboard"
+        tools:layout="@layout/fragment_supplier_dashboard" />
+
+    <fragment
+        android:id="@+id/productsFragment"
+        android:name="com.example.barcelonastore.ui.ProductsFragment"
+        android:label="@string/products"
+        tools:layout="@layout/fragment_products" />
+
+    <fragment
+        android:id="@+id/checkoutFragment"
+        android:name="com.example.barcelonastore.ui.CheckoutFragment"
+        android:label="@string/checkout"
+        tools:layout="@layout/fragment_checkout" />
+
+    <fragment
+        android:id="@+id/chatFragment"
+        android:name="com.example.barcelonastore.ui.ChatFragment"
+        android:label="Chat"
+        tools:layout="@layout/fragment_chat" />
+
+    <fragment
+        android:id="@+id/suppliersFragment"
+        android:name="com.example.barcelonastore.ui.SuppliersFragment"
+        android:label="@string/suppliers"
+        tools:layout="@layout/fragment_suppliers" />
+
+    <fragment
+        android:id="@+id/reportsFragment"
+        android:name="com.example.barcelonastore.ui.ReportsFragment"
+        android:label="@string/reports"
+        tools:layout="@layout/fragment_reports" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.barcelonastore.ui.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile" />
+
+    <fragment
+        android:id="@+id/notificationsFragment"
+        android:name="com.example.barcelonastore.ui.NotificationsFragment"
+        android:label="Notifications"
+        tools:layout="@layout/fragment_notifications" />
+
+    <action
+        android:id="@+id/action_global_loginFragment"
+        app:destination="@id/loginFragment"
+        app:popUpTo="@id/nav_graph"
+        app:popUpToInclusive="true" />
+</navigation>

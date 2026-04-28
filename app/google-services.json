@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "319120668390",
+    "project_id": "barcelonstore",
+    "storage_bucket": "barcelonstore.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:319120668390:android:a8785967ac0d53f35b6d27",
+        "android_client_info": {
+          "package_name": "com.example.barcelonastore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnFtAPn_tl7nNQwJQTKPp5nHU3LqKMzYY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

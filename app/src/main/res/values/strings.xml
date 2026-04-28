@@ -1,0 +1,94 @@
+<resources>
+    <string name="app_name">Barcelon Store</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="products">Products</string>
+    <string name="checkout">Checkout</string>
+    <string name="suppliers">Suppliers</string>
+    <string name="reports">Reports</string>
+    
+    <!-- Dashboard -->
+    <string name="total_products">Total Products</string>
+    <string name="low_stock_items">Low Stock Items</string>
+    <string name="total_sales">Total Sales</string>
+    <string name="inventory_value">Inventory Value</string>
+    <string name="low_stock_alert">Low Stock Alert</string>
+    <string name="contact_supplier">Contact Supplier</string>
+    <string name="restock">Restock</string>
+    
+    <!-- Products -->
+    <string name="add_product">Add Product</string>
+    <string name="edit_product">Edit Product</string>
+    <string name="product_name">Product Name</string>
+    <string name="description">Description</string>
+    <string name="default_price">Default Price</string>
+    <string name="current_stock">Current Stock</string>
+    <string name="min_threshold">Minimum Threshold</string>
+    <string name="select_supplier">Select Supplier</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="no_products">No products yet. Add your first product!</string>
+    
+    <!-- Checkout -->
+    <string name="select_product">Select Product</string>
+    <string name="quantity">Quantity</string>
+    <string name="selling_price">Selling Price</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="cart">Cart</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="total">Total</string>
+    <string name="process_sale">Process Sale</string>
+    <string name="clear_cart">Clear Cart</string>
+    <string name="cart_empty">Cart is empty</string>
+    <string name="sale_complete">Sale completed successfully!</string>
+    <string name="insufficient_stock">Insufficient stock!</string>
+    
+    <!-- Suppliers -->
+    <string name="add_supplier">Add Supplier</string>
+    <string name="edit_supplier">Edit Supplier</string>
+    <string name="supplier_name">Supplier Name</string>
+    <string name="contact_number">Contact Number</string>
+    <string name="email">Email</string>
+    <string name="address">Address</string>
+    <string name="no_suppliers">No suppliers yet. Add your first supplier!</string>
+    <string name="call">Call</string>
+    <string name="send_sms">Send SMS</string>
+    <string name="send_email">Send Email</string>
+    <string name="chat">Chat</string>
+
+    <!-- Reports -->
+    <string name="sales_report">Sales Report</string>
+    <string name="inventory_report">Inventory Report</string>
+    <string name="daily">Daily</string>
+    <string name="weekly">Weekly</string>
+    <string name="monthly">Monthly</string>
+    <string name="total_transactions">Total Transactions</string>
+    <string name="total_revenue">Total Revenue</string>
+    <string name="top_selling">Top Selling Products</string>
+    
+    <!-- Common -->
+    <string name="currency_format">₱%.2f</string>
+    <string name="stock_format">%d units</string>
+    <string name="loading">Loading…</string>
+    <string name="error">Error</string>
+    <string name="confirm">Confirm</string>
+    <string name="confirm_delete">Are you sure you want to delete this item?</string>
+    <string name="quantity_to_add">Quantity to Add</string>
+    <string name="notes">Notes (Optional)</string>
+    <string name="logout">Logout</string>
+    <string name="logout_confirm_title">Log Out</string>
+    <string name="logout_confirm_message">Are you sure you want to log out?</string>
+    <string name="restricted">Restricted</string>
+    <string name="menu_admin">Admin Menu</string>
+    <string name="menu_cashier">Cashier Menu</string>
+    <string name="payment_method">Select Payment Method</string>
+    <string name="amount_to_pay">Amount to Pay</string>
+    <string name="qr_instructions">Scan this QR code using your %1$s app to pay.</string>
+    <string name="complete_transaction">Complete Transaction</string>
+    <string name="status_out_of_stock">Out of Stock</string>
+    <string name="status_low_stock">Low Stock</string>
+    <!-- Firebase Google Login -->
+    <string name="default_web_client_id">319120668390-7enguivd203gfrk9qnfn8be8nfn1fabi.apps.googleusercontent.com</string>
+
+    <string name="status_in_stock">In Stock</string>
+</resources>
